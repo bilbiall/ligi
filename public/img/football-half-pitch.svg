@@ -1,0 +1,38 @@
+<svg width="1200" height="1080" viewBox="0 0 1200 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pitchBg" x1="0" y1="0" x2="1200" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#16A34A"/>
+      <stop offset="1" stop-color="#15803D"/>
+    </linearGradient>
+    <pattern id="stripes" width="180" height="180" patternUnits="userSpaceOnUse">
+      <rect width="90" height="180" fill="rgba(255,255,255,0.06)"/>
+      <rect x="90" width="90" height="180" fill="rgba(0,0,0,0.04)"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="1080" rx="36" fill="url(#pitchBg)"/>
+  <rect width="1200" height="1080" rx="36" fill="url(#stripes)"/>
+
+  <rect x="40" y="40" width="1120" height="1000" rx="20" stroke="white" stroke-width="8"/>
+
+  <rect x="270" y="40" width="660" height="250" stroke="white" stroke-width="8"/>
+  <rect x="430" y="40" width="340" height="120" stroke="white" stroke-width="8"/>
+  <line x1="520" y1="40" x2="680" y2="40" stroke="white" stroke-width="8"/>
+  <circle cx="600" cy="230" r="6" fill="white"/>
+  <path d="M500 290C500 240 700 240 700 290" stroke="white" stroke-width="8"/>
+
+  <rect x="270" y="790" width="660" height="250" stroke="white" stroke-width="8"/>
+  <rect x="430" y="920" width="340" height="120" stroke="white" stroke-width="8"/>
+  <line x1="520" y1="1040" x2="680" y2="1040" stroke="white" stroke-width="8"/>
+  <circle cx="600" cy="850" r="6" fill="white"/>
+  <path d="M500 790C500 840 700 840 700 790" stroke="white" stroke-width="8"/>
+
+  <line x1="40" y1="540" x2="1160" y2="540" stroke="white" stroke-width="8"/>
+  <circle cx="600" cy="540" r="95" stroke="white" stroke-width="8"/>
+  <circle cx="600" cy="540" r="6" fill="white"/>
+
+  <path d="M40 130C40 82 82 40 130 40" stroke="white" stroke-width="8"/>
+  <path d="M1160 130C1160 82 1118 40 1070 40" stroke="white" stroke-width="8"/>
+  <path d="M40 950C40 998 82 1040 130 1040" stroke="white" stroke-width="8"/>
+  <path d="M1160 950C1160 998 1118 1040 1070 1040" stroke="white" stroke-width="8"/>
+</svg>
